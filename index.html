@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ava Kopicko</title>
+  <!-- Load Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              accent: '#1d4ed8',
+              muted: '#64748b',
+              border: '#e2e8f0',
+              surface: '#f8fafc',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    section[id] {
+      scroll-margin-top: 5rem;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Top Navigation Menu -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3 sm:h-16 gap-2 sm:gap-0">
+        <a href="#" class="text-lg font-semibold tracking-tight text-slate-900 hover:text-blue-700 transition-colors">
+          Ava Kopicko
+        </a>
+        <nav aria-label="Primary Navigation" class="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-1 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-slate-900 transition-colors py-1">About</a>
+          <a href="#experience" class="hover:text-slate-900 transition-colors py-1">Experience</a>
+          <a href="#projects" class="hover:text-slate-900 transition-colors py-1">Projects</a>
+          <a href="#skills" class="hover:text-slate-900 transition-colors py-1">Skills</a>
+          <a href="#education" class="hover:text-slate-900 transition-colors py-1">Education</a>
+          <a href="#interests" class="hover:text-slate-900 transition-colors py-1">Interests</a>
+          <a href="#contact" class="hover:text-slate-900 transition-colors py-1">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16 sm:space-y-20">
+
+    <!-- Hero / Header Profile Section -->
+    <section class="flex flex-col sm:flex-row items-center sm:items-start gap-8 pb-12 border-b border-slate-200">
+      <div class="shrink-0">
+        <img
+          src="photo.jpg"
+          alt="Portrait of Ava Kopicko"
+          onerror="this.onerror=null;this.src='https://placehold.co/320x320/f1f5f9/334155?text=Ava+Kopicko';"
+          class="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl object-cover object-top border border-slate-200 shadow-sm bg-slate-50"
+        />
+      </div>
+      <div class="text-center sm:text-left space-y-3 pt-1">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+          Ava Kopicko
+        </h1>
+        <p class="text-base sm:text-lg font-medium text-slate-600">
+          Bachelor of Business Administration Student &bull; University of Massachusetts Lowell
+        </p>
+        <p class="text-sm text-slate-500">
+          Division I Women&rsquo;s Soccer Student-Athlete
+        </p>
+        <div class="pt-2 flex flex-wrap justify-center sm:justify-start gap-3">
+          <a href="mailto:avakopi204@gmail.com" class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+            Email Me
+          </a>
+          <a href="#experience" class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 text-slate-700 hover:bg-slate-50 transition-colors">
+            View Experience
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        About
+      </h2>
+      <p class="text-slate-700 leading-relaxed text-base">
+        Motivated and disciplined Business student at the University of Massachusetts Lowell (UMass Lowell) with experience in team management, customer service, cash handling, and youth soccer coaching. Division I women&rsquo;s soccer student-athlete with strong leadership, communication, time management, and problem-solving skills. Seeking opportunities to gain professional business experience and develop skills in marketing, management, and entrepreneurship.
+      </p>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Experience
+      </h2>
+
+      <div class="space-y-8">
+        <!-- Role 1 -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-slate-900">
+                Youth Soccer Camp Coach
+              </h3>
+              <p class="text-sm font-medium text-slate-600">
+                Harvard University &amp; UMass Lowell
+              </p>
+            </div>
+            <span class="text-sm text-slate-500 font-medium">
+              June 2026 &ndash; Present
+            </span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-slate-700 leading-relaxed pt-1">
+            <li>Coached young soccer players in fundamental techniques, skill development, and game strategies.</li>
+            <li>Led drills and activities to strengthen players&rsquo; technical abilities and teamwork.</li>
+            <li>Communicated instructions clearly and adapted coaching to players&rsquo; different skill levels.</li>
+            <li>Encouraged sportsmanship, discipline, and confidence in a positive learning environment.</li>
+          </ul>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-slate-900">
+                Server / Head Cashier
+              </h3>
+              <p class="text-sm font-medium text-slate-600">
+                Hayward&rsquo;s Ice Cream
+              </p>
+            </div>
+            <span class="text-sm text-slate-500 font-medium">
+              June 2023 &ndash; Present
+            </span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-slate-700 leading-relaxed pt-1">
+            <li>Served customers and provided friendly, efficient service in a fast-paced environment.</li>
+            <li>Processed payments and balanced cash transactions accurately.</li>
+            <li>Assisted with daily operations and maintained a clean, organized workspace.</li>
+            <li>Resolved customer concerns professionally while maintaining a positive customer experience.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Projects
+      </h2>
+      <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-5 text-sm text-slate-600">
+        No projects listed yet.
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Skills
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Leadership
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Team Management
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Time Management
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Customer Service
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Communication
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Teamwork
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Cash Handling
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Problem-Solving
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-2xs">
+          Organization
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Education
+      </h2>
+      <div class="space-y-2">
+        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+          <div>
+            <h3 class="text-base font-semibold text-slate-900">
+              Bachelor of Business Administration
+            </h3>
+            <p class="text-sm font-medium text-slate-600">
+              Manning School of Business, University of Massachusetts Lowell
+            </p>
+          </div>
+          <span class="text-sm text-slate-500 font-medium">
+            Sep 2025 &ndash; Present
+          </span>
+        </div>
+        <ul class="list-disc list-outside ml-5 space-y-1 text-sm sm:text-base text-slate-700 pt-1">
+          <li>Major in Business Administration</li>
+          <li>Expected Graduation: May 2029</li>
+          <li>GPA: 3.57</li>
+          <li>Division I Women&rsquo;s Soccer Student-Athlete</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Interests
+      </h2>
+      <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-5 text-sm text-slate-600">
+        No interests or hobbies listed yet.
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-slate-900 border-b border-slate-200 pb-2">
+        Contact
+      </h2>
+      <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <p class="text-sm font-medium text-slate-600">Email</p>
+          <a href="mailto:avakopi204@gmail.com" id="email-address" class="text-base font-semibold text-slate-900 hover:text-blue-700 transition-colors">
+            avakopi204@gmail.com
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="copyEmail()"
+            class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+          >
+            Copy Email
+          </button>
+          <a
+            href="mailto:avakopi204@gmail.com"
+            class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+          >
+            Send Message
+          </a>
+        </div>
+      </div>
+      <!-- Subtle confirmation toast for clipboard copy -->
+      <p id="copy-feedback" class="text-xs font-medium text-emerald-700 hidden" role="status">
+        Email address copied to clipboard.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-slate-200 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>&copy; <span id="year"></span> Ava Kopicko</p>
+      <p>University of Massachusetts Lowell</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Copy email address using execCommand for iframe compatibility
+    function copyEmail() {
+      const emailText = document.getElementById('email-address').textContent.trim();
+      const tempInput = document.createElement('textarea');
+      tempInput.value = emailText;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const feedback = document.getElementById('copy-feedback');
+        feedback.classList.remove('hidden');
+        setTimeout(() => {
+          feedback.classList.add('hidden');
+        }, 2500);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    }
+  </script>
+</body>
+</html>
